@@ -1,6 +1,6 @@
 name: apiverve_tipcalculator
 description: "Tip Calculator computes tips and splits bill totals across group members. Pass a pre-tip bill amount, tip percentage, and group size to get the tip total, overall cost, and individual per-person shares."
-version: 1.2.7
+version: 1.2.8
 homepage: https://apiverve.com/marketplace/tipcalculator?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/tipcalculator-api/tree/main/dart
 
